@@ -1,6 +1,6 @@
 {
   "name": "@console-one/address",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Multi-dimensional addresses for objects: each entity carries a stable anchor plus optional secondary coordinates (tenant, environment, version, parent). Parses and serializes a compact textual form. Zero dependencies.",
   "repository": {
     "type": "git",
